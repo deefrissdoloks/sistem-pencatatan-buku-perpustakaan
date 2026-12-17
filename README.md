@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.svg" alt="Library Book Management System" width="100%" />
+<img src="header .svg" alt="Library Book Management System" width="100%" />
 
 **A Laravel-based web application for managing library books and borrowing activities.**
 
