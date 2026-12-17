@@ -1,548 +1,284 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<div align="center">
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+<img src="assets/header.svg" alt="Library Book Management System" width="100%" />
 
-## About Laravel
+**A Laravel-based web application for managing library books and borrowing activities.**
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+[![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com/)
+[![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
+[![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-UI-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+[Overview](#-overview) · [Features](#-key-features) · [Architecture](#-application-architecture) · [Installation](#-getting-started)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+[GitHub Repository](https://github.com/deefrissdoloks/sistem-pencatatan-buku-perpustakaan) · [Developer Portfolio](https://deefrissdoloks.github.io/defris-dolokaribu-portfolio/)
 
-## Learning Laravel
-
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application. 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-## Laravel Sponsors
-
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
-
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing  
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-
-
-# 📚 Sistem Pencatatan Buku Perpustakaan
-
-## 📖 Tentang Project
-
-**Sistem Pencatatan Buku Perpustakaan** adalah aplikasi berbasis web yang dibuat untuk membantu proses pengelolaan data buku dan peminjaman buku di perpustakaan.
-
-Project ini dikembangkan sebagai salah satu project pembelajaran dalam pengembangan aplikasi web menggunakan **Laravel**.
-
-Sistem menyediakan beberapa fungsi utama seperti pengelolaan data buku, pencatatan peminjaman, autentikasi pengguna, pengelolaan profil, serta beberapa fitur pendukung untuk membantu proses administrasi perpustakaan.
+</div>
 
 ---
 
-## 🎯 Tujuan Project
+## 📚 Overview
 
-Project ini dibuat dengan beberapa tujuan:
+**Library Book Management System** is a web application developed to support day-to-day library administration. It brings book catalog management and borrowing records into one application, helping users maintain organized and accessible library data.
 
-- Membuat sistem pencatatan buku berbasis web.
-- Mempermudah pengelolaan data buku.
-- Membantu proses pencatatan peminjaman buku.
-- Mengurangi proses pencatatan secara manual.
-- Menerapkan konsep CRUD dalam aplikasi web.
-- Menerapkan autentikasi dan manajemen pengguna.
-- Menerapkan database pada aplikasi berbasis Laravel.
-- Mempelajari pengembangan aplikasi web menggunakan framework Laravel.
+The project was built as an academic web development project using the Laravel framework. It applies the Model–View–Controller (MVC) pattern and includes authentication, database-backed book management, borrowing workflows, and supporting features such as PDF generation and email notifications.
 
----
+## 🎯 Project Objectives
 
-## ✨ Fitur Utama
+- Digitize book catalog and borrowing records.
+- Provide a centralized interface for managing library information.
+- Support book availability and stock tracking.
+- Organize borrowing transactions and their statuses.
+- Apply Laravel MVC, database operations, authentication, and validation in a practical application.
 
-### 🔐 1. Autentikasi Pengguna
+## ✨ Key Features
 
-Sistem menyediakan fitur autentikasi pengguna yang terdiri dari:
-
-- Login
-- Register
-- Logout
-- Verifikasi email
-- Lupa password
-- Reset password
-- Konfirmasi password
-- Pengubahan password
-- Pengelolaan informasi profil
-
----
-
-### 📚 2. Pengelolaan Data Buku
-
-Sistem menyediakan fitur untuk mengelola data buku.
-
-Fitur yang tersedia meliputi:
-
-- Menampilkan daftar buku
-- Menambahkan data buku
-- Mengubah data buku
-- Menghapus data buku
-- Melihat informasi buku
-- Pencarian data buku
-- Pengelolaan stok buku
-- Pembuatan tampilan data buku dalam bentuk PDF
-
-Data buku yang digunakan dalam sistem mencakup informasi seperti:
-
-- Kode buku
-- Judul
-- Penulis
-- Penerbit
-- Tahun
-- Kategori
-- Stok
-
----
-
-### 📖 3. Pencatatan Peminjaman Buku
-
-Sistem juga menyediakan fitur untuk melakukan pencatatan peminjaman buku.
-
-Fitur peminjaman meliputi:
-
-- Menampilkan data peminjaman
-- Menambahkan data peminjaman
-- Mencatat informasi peminjam
-- Mencatat buku yang dipinjam
-- Mengelola data peminjaman
-- Menampilkan informasi status peminjaman
-
----
-
-### 📷 4. Scanner
-
-Project menyediakan halaman scanner yang digunakan sebagai bagian dari proses pencatatan peminjaman.
-
-Fitur ini terdapat pada bagian:
-
-`resources/views/borrowings/scanner.blade.php`
-
----
-
-### 📧 5. Notifikasi Peminjaman
-
-Sistem memiliki fitur notifikasi melalui email yang digunakan untuk memberikan informasi terkait proses peminjaman.
-
-Implementasi email terdapat pada:
-
-`app/Mail/NotifikasiBorrowing.php`
-
-dan tampilan email terdapat pada:
-
-`resources/views/emails/notifikasi_borrowing.blade.php`
-
----
-
-### 👤 6. Manajemen Profil
-
-Pengguna dapat mengelola informasi akun melalui halaman profil.
-
-Fitur yang tersedia meliputi:
-
-- Mengubah informasi profil
-- Mengubah password
-- Menghapus akun
-
----
-
-## 🛠️ Teknologi yang Digunakan
-
-Project ini menggunakan beberapa teknologi berikut:
-
-| Teknologi | Penggunaan |
+| Module | Capabilities |
 |---|---|
-| Laravel | Framework utama aplikasi |
-| PHP | Bahasa pemrograman backend |
-| MySQL | Database |
-| Blade | Template engine |
-| Tailwind CSS | Styling tampilan |
-| Vite | Pengelolaan asset frontend |
-| JavaScript | Interaksi pada halaman web |
-| HTML | Struktur halaman |
-| CSS | Tampilan halaman |
-| Composer | Dependency management PHP |
-| npm | Dependency management frontend |
+| **Authentication** | Login, registration, logout, email verification, forgot/reset password, and password confirmation. |
+| **Book Management** | Create, view, update, delete, and search book records; manage stock; export book data to PDF. |
+| **Borrowing Management** | Record borrowing transactions, manage borrower and book information, and review borrowing status. |
+| **Scanner** | Scanner page provided as part of the borrowing workflow. |
+| **Email Notification** | Send email notifications related to borrowing activities. |
+| **User Profile** | Update profile information, change password, and delete an account. |
+| **Dashboard** | Provide a library information dashboard. |
 
----
+## 🧰 Technology Stack
 
-## 🏗️ Struktur Project
+| Technology | Role |
+|---|---|
+| [Laravel 12](https://laravel.com/) | Main PHP web application framework |
+| [PHP 8.2+](https://www.php.net/) | Backend programming language |
+| [MySQL](https://www.mysql.com/) | Relational database |
+| Blade | Server-side view templating |
+| [Tailwind CSS](https://tailwindcss.com/) | UI styling |
+| [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) | Client-side interactions |
+| [Vite](https://vite.dev/) | Frontend asset development and build tooling |
+| [Composer](https://getcomposer.org/) | PHP dependency management |
+| [npm](https://www.npmjs.com/) | JavaScript dependency management |
+| Laravel Sanctum | API token and authentication support included in the project dependencies |
+| Laravel DomPDF | PDF document generation |
+| Simple QrCode | QR code generation |
 
-Struktur utama project:
+## 🏗️ Application Architecture
+
+The application follows Laravel's MVC structure. A typical request is routed to the relevant controller, which interacts with Eloquent models and the database before returning a Blade view.
+
+```mermaid
+flowchart TD
+    U[User / Browser] --> R[Laravel Routes]
+    R --> C[Controllers]
+    C --> M[Eloquent Models]
+    M --> DB[(MySQL Database)]
+    C --> V[Blade Views]
+    V --> U
+    C --> S[Supporting Services]
+    S --> PDF[PDF Generation]
+    S --> MAIL[Email Notifications]
+    S --> QR[QR Code / Scanner Workflow]
+```
+
+### Main application modules
 
 ```text
-SistemPencatatanBukuPerpustakaan/
-│
-├── app/
-│   ├── Http/
-│   ├── Mail/
-│   ├── Models/
-│   └── Providers/
-│
-├── bootstrap/
-│
-├── config/
-│
-├── database/
-│   ├── factories/
-│   ├── migrations/
-│   └── seeders/
-│
-├── public/
-│
-├── resources/
-│   ├── css/
-│   ├── js/
-│   └── views/
-│       ├── auth/
-│       ├── books/
-│       ├── borrowings/
-│       ├── components/
-│       ├── emails/
-│       ├── layouts/
-│       └── profile/
-│
-├── routes/
-│
-├── storage/
-│
-├── tests/
-│
-├── composer.json
-├── package.json
-├── phpunit.xml
-├── tailwind.config.js
-└── vite.config.js
+app/
+├── Http/
+│   └── Controllers/
+├── Mail/
+├── Models/
+└── Providers/
 
-🗂️ Struktur Modul
-Modul Buku
-resources/views/books/
-├── create.blade.php
-├── edit.blade.php
-├── index.blade.php
-└── pdf.blade.php
+database/
+├── migrations/
+├── factories/
+└── seeders/
 
-Modul ini digunakan untuk mengelola data buku dan menampilkan data buku.
+resources/
+├── css/
+├── js/
+└── views/
+    ├── auth/
+    ├── books/
+    ├── borrowings/
+    ├── components/
+    ├── emails/
+    ├── layouts/
+    └── profile/
 
-Modul Peminjaman
-resources/views/borrowings/
-├── create.blade.php
-├── index.blade.php
-└── scanner.blade.php
+routes/
+├── web.php
+└── auth.php
+```
 
-Modul ini digunakan untuk proses pencatatan dan pengelolaan peminjaman buku.
+The structure above highlights the main areas relevant to the application's features. Other Laravel framework directories and configuration files are omitted for readability.
 
-Modul Autentikasi
-resources/views/auth/
-├── login.blade.php
-├── register.blade.php
-├── forgot-password.blade.php
-├── reset-password.blade.php
-├── confirm-password.blade.php
-└── verify-email.blade.php
+## 🔄 Core Workflows
 
-Modul ini digunakan untuk proses autentikasi pengguna.
+### Book management
 
-🗄️ Database
+1. An authorized user opens the book management page.
+2. The user views or searches the available book records.
+3. The user adds, edits, or removes a book record.
+4. The application stores the changes in the database.
+5. Book information can be exported as a PDF document.
 
-Project menggunakan database untuk menyimpan data aplikasi.
+### Borrowing management
 
-Beberapa migration yang terdapat dalam project antara lain:
+1. The user accesses the borrowing module.
+2. Borrower and book information are entered or selected.
+3. The borrowing transaction is recorded.
+4. The transaction status can be managed through the application.
+5. Email notification functionality supports communication related to borrowing.
 
-database/migrations/
+## ⚙️ Getting Started
 
-0001_01_01_000000_create_users_table.php
-0001_01_01_000001_create_cache_table.php
-0001_01_01_000002_create_jobs_table.php
+Follow these steps to run the project locally.
 
-2025_12_17_081354_create_books_table.php
-2025_12_17_083753_create_personal_access_tokens_table.php
-2025_12_17_085335_add_role_to_users_table.php
-2025_12_17_092554_create_borrowings_table.php
-2025_12_19_132914_add_uuid_to_books_table.php
+### Prerequisites
 
-Model utama yang digunakan:
+Make sure the following tools are installed:
 
-app/Models/
-├── Book.php
-├── Borrowing.php
-└── User.php
-🔄 Alur Sistem
+- PHP 8.2 or later
+- Composer
+- MySQL
+- Node.js and npm
+- Git
 
-Secara umum alur penggunaan sistem adalah:
+### 1. Clone the repository
 
-User
-  │
-  ▼
-Login / Register
-  │
-  ▼
-Dashboard
-  │
-  ├───────────────┐
-  ▼               ▼
-Data Buku      Peminjaman
-  │               │
-  ▼               ▼
-Tambah/Edit     Catat Peminjaman
-Data Buku          │
-  │                ▼
-  ▼             Data Peminjaman
-Database            │
-  │                ▼
-  └──────────────► Database
-💻 Instalasi Project
-1. Clone Repository
-
-Clone repository menggunakan Git:
-
-git clone https://github.com/defrisdoloksaribu/sistem-pencatatan-buku-perpustakaan.git
-
-Masuk ke folder project:
-
+```bash
+git clone https://github.com/deefrissdoloks/sistem-pencatatan-buku-perpustakaan.git
 cd sistem-pencatatan-buku-perpustakaan
-2. Install Dependency Laravel
+```
 
-Jalankan:
+### 2. Install dependencies
 
+```bash
 composer install
-3. Install Dependency Frontend
-
-Jalankan:
-
 npm install
-4. Membuat File Environment
+```
 
-Buat file .env berdasarkan file konfigurasi environment Laravel.
+### 3. Configure the environment
 
-Jika file .env.example tersedia:
+Create your local environment file:
 
-copy .env.example .env
-
-Pada Linux / macOS:
-
+```bash
 cp .env.example .env
-5. Generate Application Key
+```
 
-Jalankan:
+On Windows Command Prompt, use:
 
+```bat
+copy .env.example .env
+```
+
+Generate the Laravel application key:
+
+```bash
 php artisan key:generate
-6. Konfigurasi Database
+```
 
-Buka file:
+### 4. Configure the database
 
-.env
+Create a MySQL database, for example `perpustakaan`, then update the database settings in your `.env` file:
 
-Kemudian sesuaikan konfigurasi database.
-
-Contoh:
-
+```env
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=perpustakaan
 DB_USERNAME=root
 DB_PASSWORD=
+```
 
-Nama database dapat disesuaikan dengan database yang digunakan pada komputer masing-masing.
+Use the database credentials configured on your own machine. Do not commit your `.env` file or real credentials.
 
-7. Menjalankan Migration
+### 5. Run database migrations
 
-Jalankan:
-
+```bash
 php artisan migrate
+```
 
-Jika ingin menjalankan migration sekaligus seeder:
+If the project seeders are intended to be used in your environment, you can run:
 
+```bash
 php artisan migrate --seed
-8. Menjalankan Aplikasi
+```
 
-Jalankan server Laravel:
+### 6. Build frontend assets
 
-php artisan serve
+For development:
 
-Kemudian buka:
-
-http://127.0.0.1:8000
-🎨 Menjalankan Frontend
-
-Untuk menjalankan Vite dalam mode development:
-
+```bash
 npm run dev
+```
 
-Jika ingin membuat asset untuk production:
+For a production asset build:
 
+```bash
 npm run build
-🧪 Testing
+```
 
-Project menggunakan PHPUnit untuk melakukan pengujian aplikasi.
+### 7. Start the Laravel development server
 
-Untuk menjalankan seluruh test:
+Open a separate terminal if Vite is running:
 
+```bash
+php artisan serve
+```
+
+Visit the application at:
+
+```text
+http://127.0.0.1:8000
+```
+
+## 🧪 Testing
+
+The repository includes PHPUnit/Laravel testing support. Run the test suite with:
+
+```bash
 php artisan test
+```
 
-atau:
+> Test results depend on the local environment and test configuration. Run the command to verify the current project state.
 
-./vendor/bin/phpunit
-📁 File Penting
+## 🔐 Configuration & Security Notes
 
-Beberapa file penting dalam project:
+- Keep environment-specific values in `.env`.
+- Do not commit database passwords, mail credentials, application secrets, or other private configuration.
+- The repository's ignore rules exclude local environment and dependency/build directories such as `.env`, `vendor`, and `node_modules`.
+- Configure mail settings in `.env` before testing email notifications.
+- Use a local development database when testing migrations.
 
-Model
-app/Models/Book.php
-app/Models/Borrowing.php
-app/Models/User.php
-Controller
+## 📌 Project Status
 
-Controller aplikasi berada di:
+**Academic Project · Laravel Web Application**
 
-app/Http/Controllers/
-Routes
+This repository documents the source code and implementation of a library book and borrowing management application. The README describes the features documented for the project; deployment and production readiness should be evaluated separately.
 
-Route utama:
+## 🚀 Possible Future Improvements
 
-routes/web.php
+- Add more detailed borrowing and return history.
+- Expand reporting and filtering by date or transaction status.
+- Improve dashboard summaries and library statistics.
+- Add deployment documentation and production environment guidance.
+- Add application screenshots and a demonstration workflow.
 
-Route API:
+## 👨‍💻 Developer
 
-routes/api.php
+**Defris Doloksaribu**  
+D3 Computer Technology · Institut Teknologi Del
 
-Route autentikasi:
+- GitHub: [@deefrissdoloks](https://github.com/deefrissdoloks)
+- Portfolio: [defris-dolokaribu-portfolio](https://deefrissdoloks.github.io/defris-dolokaribu-portfolio/)
 
-routes/auth.php
-Views
+---
 
-Tampilan aplikasi berada di:
+<div align="center">
 
-resources/views/
-🔒 Keamanan
+**Built with Laravel · Documented for learning and collaboration**
 
-File konfigurasi environment seperti .env tidak disimpan di repository.
+If you find this project useful, feel free to explore the source code or share feedback.
 
-Beberapa file dan folder yang tidak perlu diunggah ke GitHub juga telah dimasukkan ke dalam .gitignore, seperti:
-
-.env
-/node_modules
-/vendor
-/public/build
-/storage/*.key
-
-Hal ini dilakukan agar file konfigurasi pribadi, dependency lokal, dan file hasil proses aplikasi tidak ikut masuk ke repository.
-
-📌 Status Project
-
-Status: Completed / Academic Project
-
-Project ini dibuat sebagai project pembelajaran dan pengembangan aplikasi web.
-
-Repository digunakan sebagai dokumentasi source code dan perkembangan project.
-
-👨‍💻 Developer
-
-Defris Doloksaribu
-
-Mahasiswa Teknologi Komputer
-Institut Teknologi Del
-
-GitHub:
-
-https://github.com/defrisdoloksaribu
-📚 Pembelajaran yang Diperoleh
-
-Melalui project ini, beberapa konsep yang dipelajari antara lain:
-
-Pengembangan aplikasi web menggunakan Laravel
-Konsep MVC
-Routing
-Controller
-Model
-Migration
-Database
-CRUD
-Blade Template
-Authentication
-Authorization / Role
-Form validation
-Email notification
-PDF generation
-Frontend asset management
-Git dan GitHub
-Struktur project Laravel
-Testing aplikasi
-🚀 Pengembangan Selanjutnya
-
-Project ini masih dapat dikembangkan dengan beberapa fitur tambahan, seperti:
-
-Dashboard dengan statistik perpustakaan
-Riwayat peminjaman yang lebih lengkap
-Sistem pengembalian buku
-Pencarian dan filter buku yang lebih detail
-Laporan peminjaman berdasarkan periode
-Pengembangan sistem notifikasi
-Peningkatan tampilan antarmuka
-Deployment aplikasi ke server
-Integrasi sistem dengan layanan cloud
-📸 Dokumentasi
-
-Dokumentasi berupa screenshot aplikasi, diagram sistem, dan laporan project dapat ditambahkan ke repository untuk memberikan gambaran lebih jelas mengenai sistem yang dikembangkan.
-
-📄 License
-
-Project ini dibuat untuk keperluan pembelajaran dan pengembangan project akademik.
-
-## Fitur Sistem
-
-- Login dan autentikasi pengguna
-- Dashboard informasi perpustakaan
-- Manajemen data buku
-- Pencarian buku
-- Penambahan dan pengeditan data buku
-- Pengelolaan stok buku
-- Peminjaman dan pengembalian buku
-- Persetujuan dan penolakan transaksi peminjaman
-- Scanner untuk proses peminjaman
-- Export data buku ke PDF
-
-## Teknologi
-
-- Laravel
-- PHP
-- MySQL
-- Blade
-- Tailwind CSS
-- Vite
+</div>
